@@ -170,9 +170,9 @@ To use LM Studio with another chat app, open the **Developer** tab and turn the 
 
 #### Ollama
 
-Works on Windows, Mac and Linux. For Mac and Linux, get it from [ollama.com/download](https://ollama.com/download).
+Works on Windows, Mac and Linux.
 
-1. Install it. Either download it from [ollama.com/download](https://ollama.com/download/windows), or open PowerShell and run:
+1. Download it from [ollama.com/download](https://ollama.com/download) and install it. On Windows you can instead open PowerShell and run:
 
    ```powershell
    winget install Ollama.Ollama
